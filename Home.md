@@ -59,6 +59,34 @@ for i in lst:
     print(album.text)
 
     print("")
+
+
+import requests as req
+from bs4 import BeautifulSoup as bs
+
+header = {'user-agent':
+'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36'}
+
+res = req.get("https://www.melon.com/chart/index.htm", headers=header)
+
+soup = bs(res.text,"html.parser")
+
+lst_50 = soup.select(".lst50")
+lst_100 = soup.select(".lst100")
+
+lst = lst_50 + lst_100
+
+for i in lst:
+    title1 = i.select_one(".ellipsis.rank01 a")
+    print(title1.text)
+
+    singer = i.select_one(".ellipsis.rank02 > a")
+    print(singer.text)
+
+    album = i.select_one(".ellipsis.rank03 > a")
+    print(album.text)
+
+    print("")
 ```
 
 
