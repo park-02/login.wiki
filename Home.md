@@ -49,12 +49,17 @@ lst_100 = soup.select(".lst100")
 
 ![image](https://github.com/user-attachments/assets/9e55f8a2-5dec-4187-a0d1-04d4abbf5a6d)
 
+---
+![image](https://github.com/user-attachments/assets/267a1586-f2da-4673-bc7e-c804853de9a5)
+
+
+
 
 ```Python
 lst = lst_50 + lst_100 # lst50과 lst100을 합치기
 
 for i in lst:
-    title1 = i.select_one(".ellipsis.rank01 a")
+    title = i.select_one(".ellipsis.rank01 a")
     print(title1.text)
 
     singer = i.select_one(".ellipsis.rank02 > a")
