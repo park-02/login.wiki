@@ -60,7 +60,7 @@ lst_100 = soup.select(".lst100")
 lst = lst_50 + lst_100 # lst50과 lst100을 합치기
 
 for i in lst:
-    title = i.select_one(".ellipsis.rank01 a")
+    title = i.select_one(".ellipsis.rank01 a") # .은 클래스를 하나로 묶고, 띄어쓰기는 안에 있는 요소를 따로 지정할 때 씁니다.
     print(title1.text)
 
     singer = i.select_one(".ellipsis.rank02 a") 
