@@ -43,7 +43,22 @@ soup = bs(res.text,"html.parser")
 
 lst_50 = soup.select(".lst50")
 lst_100 = soup.select(".lst100")
+lst_50 = soup.select(".lst50")
+lst_100 = soup.select(".lst100")
 
+lst = lst_50 + lst_100
+
+for i in lst:
+    title1 = i.select_one(".ellipsis.rank01 a")
+    print(title1.text)
+
+    singer = i.select_one(".ellipsis.rank02 > a")
+    print(singer.text)
+
+    album = i.select_one(".ellipsis.rank03 > a")
+    print(album.text)
+
+    print("")
 ```
 
 
