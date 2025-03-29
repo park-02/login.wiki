@@ -52,6 +52,7 @@ lst_100 = soup.select(".lst100")
 ---
 ![image](https://github.com/user-attachments/assets/267a1586-f2da-4673-bc7e-c804853de9a5)
 
+![image](https://github.com/user-attachments/assets/1908d557-1139-46a2-9ab6-982b724a3f88)
 
 
 
