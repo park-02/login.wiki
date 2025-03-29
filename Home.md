@@ -104,6 +104,5 @@ for i in lst:
     print("")
 ```
 
-![image](https://github.com/user-attachments/assets/f984f9af-5021-402d-9d79-bac070ab1d3f)
-
+![image](https://github.com/user-attachments/assets/a24ec942-487a-438d-a7b5-511686ca4154)
 
