@@ -13,7 +13,7 @@ res = req.get("https://www.melon.com/chart/")
 print(res)
 ```
 ![image](https://github.com/user-attachments/assets/e8466091-35ab-4575-8ed0-9e930d5f44a7)
-* <Response [406]>에러가 뜨는 이유는 서버가 클라이언트의 요청 헤더 중 User-Agent 등의 정보가 누락되었거나 브라우저가 아닌 것으로 인식하기 때문입니다.
+* <Response [406]>에러가 뜨는 이유는 서버가 클라이언트의 요청 헤더 중 User-Agent 정보가 누락되었거나 브라우저가 아닌 것으로 인식하기 때문입니다.
 이 문제를 해결하려면 웹브라우저 -> F12 -> Network -> Type : Document -> headers에서
 ![image](https://github.com/user-attachments/assets/bbafb355-e18e-45ca-acc0-44dacec7e4d3)
 를 복사해서 dictionary 자료형의 {'Header-Name': 'value'} 구조로 입력하면 됩니다. 
