@@ -40,41 +40,18 @@ soup = bs(res.text,"html.parser")
 
 
 ```Python
-
 lst_50 = soup.select(".lst50")
 lst_100 = soup.select(".lst100")
-lst_50 = soup.select(".lst50")
-lst_100 = soup.select(".lst100")
-
-lst = lst_50 + lst_100
-
-for i in lst:
-    title1 = i.select_one(".ellipsis.rank01 a")
-    print(title1.text)
-
-    singer = i.select_one(".ellipsis.rank02 > a")
-    print(singer.text)
-
-    album = i.select_one(".ellipsis.rank03 > a")
-    print(album.text)
-
-    print("")
+```
+![image](https://github.com/user-attachments/assets/10c8448c-d5ca-486f-b9a7-e9717d0d748a)
+* ```주위점 : 1위부터 50위까지는 lst50 클래스, 51위부터 100위까지는 lst100 클래스에 들어가 있습니다.```
 
 
-import requests as req
-from bs4 import BeautifulSoup as bs
+![image](https://github.com/user-attachments/assets/9e55f8a2-5dec-4187-a0d1-04d4abbf5a6d)
 
-header = {'user-agent':
-'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36'}
 
-res = req.get("https://www.melon.com/chart/index.htm", headers=header)
-
-soup = bs(res.text,"html.parser")
-
-lst_50 = soup.select(".lst50")
-lst_100 = soup.select(".lst100")
-
-lst = lst_50 + lst_100
+```Python
+lst = lst_50 + lst_100 # lst50과 lst100을 합치기
 
 for i in lst:
     title1 = i.select_one(".ellipsis.rank01 a")
