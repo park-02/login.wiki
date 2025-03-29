@@ -59,7 +59,7 @@ lst_100 = soup.select(".lst100")
 lst = lst_50 + lst_100 # lst50과 lst100을 합치기
 
 for i in lst:
-    title = i.select_one(".ellipsis.rank01 a") # .ellipsis.rank01 클래스 안에 <a> 태그가 있어서 뒤에 a를 씁니다.
+    title = i.select_one(".ellipsis.rank01 a")
     print(title1.text)
 
     singer = i.select_one(".ellipsis.rank02 a") 
@@ -70,7 +70,8 @@ for i in lst:
 
     print("")
 ```
-
+* for문을 사용해 출력하기 위해 lst50과 lst100을 합쳐 lst로 만든 후 반복문을 돌립니다.
+이때 .ellipsis.rank01(02,03) 뒤에 a를 붙이는 이유는, 해당 클래스 안에 있는 <a> 태그에 노래 제목, 가수 이름, 앨범명이 들어 있기 때문입니다.
 
 
 
