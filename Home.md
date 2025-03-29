@@ -59,13 +59,13 @@ lst_100 = soup.select(".lst100")
 lst = lst_50 + lst_100 # lst50과 lst100을 합치기
 
 for i in lst:
-    title = i.select_one(".ellipsis.rank01 a")
+    title = i.select_one(".ellipsis.rank01 a") # .ellipsis.rank01 클래스 안에 <a> 태그가 있어서 뒤에 a를 씁니다.
     print(title1.text)
 
-    singer = i.select_one(".ellipsis.rank02 > a")
+    singer = i.select_one(".ellipsis.rank02 a") 
     print(singer.text)
 
-    album = i.select_one(".ellipsis.rank03 > a")
+    album = i.select_one(".ellipsis.rank03 a")
     print(album.text)
 
     print("")
